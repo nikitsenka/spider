@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Spider app icon: a purple crystal spider on a black rounded square">
+<defs>
+<linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#121212"></stop>
+<stop offset="1" stop-color="#000000"></stop>
+</linearGradient>
+<clipPath id="tileClip"><rect x="32" y="32" width="448" height="448" rx="100"></rect></clipPath>
+<radialGradient id="glow" cx="256" cy="290" r="230" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#8257F0" stop-opacity="0.34"></stop>
+<stop offset="0.55" stop-color="#8257F0" stop-opacity="0.08"></stop>
+<stop offset="1" stop-color="#8257F0" stop-opacity="0"></stop>
+</radialGradient>
+<linearGradient id="leg" x1="80" y1="60" x2="432" y2="400" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#C4B1FB"></stop>
+<stop offset="0.5" stop-color="#8257F0"></stop>
+<stop offset="1" stop-color="#5B2FD6"></stop>
+</linearGradient>
+<linearGradient id="head" x1="226" y1="176" x2="286" y2="236" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#B79CFA"></stop>
+<stop offset="1" stop-color="#6D3FE0"></stop>
+</linearGradient>
+<linearGradient id="thread" x1="256" y1="-60" x2="256" y2="176" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#A68AF9" stop-opacity="0"></stop>
+<stop offset="1" stop-color="#A68AF9" stop-opacity="0.85"></stop>
+</linearGradient>
+</defs>
+<rect x="32" y="32" width="448" height="448" rx="100" fill="url(#tile)"></rect>
+<g clip-path="url(#tileClip)">
+<rect x="0" y="0" width="512" height="512" fill="url(#glow)"></rect>
+<g transform="translate(256 268) scale(0.84) translate(-256 -236)">
+<line x1="256" y1="-60" x2="256" y2="178" stroke="url(#thread)" stroke-width="3" stroke-linecap="round"></line>
+<g fill="none" stroke="url(#leg)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+<path d="M236 196 L176 136 L158 70"></path>
+<path d="M230 206 L136 172 L88 136"></path>
+<path d="M230 222 L136 250 L92 300"></path>
+<path d="M238 234 L176 310 L166 392"></path>
+<path d="M276 196 L336 136 L354 70"></path>
+<path d="M282 206 L376 172 L424 136"></path>
+<path d="M282 222 L376 250 L420 300"></path>
+<path d="M274 234 L336 310 L346 392"></path>
+</g>
+<g stroke="#000000" stroke-width="2.5" stroke-linejoin="round">
+<polygon points="256,318 256,246 304,278" fill="#B79CFA"></polygon>
+<polygon points="256,318 304,278 298,356" fill="#8257F0"></polygon>
+<polygon points="256,318 298,356 256,402" fill="#5E33CF"></polygon>
+<polygon points="256,318 256,402 214,356" fill="#4B25B0"></polygon>
+<polygon points="256,318 214,356 208,278" fill="#7246E6"></polygon>
+<polygon points="256,318 208,278 256,246" fill="#A68AF9"></polygon>
+</g>
+<circle cx="256" cy="206" r="31" fill="url(#head)" stroke="#000000" stroke-width="2.5"></circle>
+<circle cx="245" cy="201" r="5" fill="#F2ECFF"></circle>
+<circle cx="267" cy="201" r="5" fill="#F2ECFF"></circle>
+<circle cx="236" cy="190" r="2.8" fill="#F2ECFF" fill-opacity="0.75"></circle>
+<circle cx="276" cy="190" r="2.8" fill="#F2ECFF" fill-opacity="0.75"></circle>
+</g>
+</g>
+<rect x="32.75" y="32.75" width="446.5" height="446.5" rx="99.5" fill="none" stroke="#8257F0" stroke-opacity="0.35" stroke-width="1.5"></rect>
+</svg>
